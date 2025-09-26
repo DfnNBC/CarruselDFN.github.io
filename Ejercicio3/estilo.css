@@ -1,0 +1,124 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.contenedor{
+    perspective: 250px;
+    width: 300px;
+    height: 150px;
+    position: relative;
+}
+
+.tarjeta{
+    width: 50px;
+    height: 100px;
+    background-color: beige;
+    font-size: 40px;
+    position:absolute;
+    top: 35px;
+    left: 125px;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    animation: Carrusel 8s linear infinite;
+}
+
+@keyframes Carrusel {
+    from {
+        transform: rotateY(360deg) translateZ(100px);
+        z-index: 10;
+        opacity: 0.9;
+    }
+    50%{
+         z-index: -10;
+        }
+    to{
+        transform: rotateX(0deg) translateZ(100px);
+    } 
+    
+}
+
+#bosque{
+    background-image: url(Imagenes/bosque.jpeg);
+        background-size: cover;
+        background-position: center;
+        animation-delay: -2s;
+}
+#bosque:hover{
+    box-shadow: 0px 0px 10px rgb(124, 238, 124);
+}
+.tarjeta h3{
+    color: white;
+    font-size: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 70px;
+    background-color: black;
+}
+#desierto{
+    background-image: url(Imagenes/desierto.jpeg);
+        background-size: cover;
+        background-position: center;
+        animation-delay: -3s;
+}
+#desierto:hover{
+    box-shadow: 0px 0px 10px rgb(255, 224, 124);
+}
+.tarjeta h3{
+    color: white;
+    font-size: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 70px;
+    background-color: black;
+}
+#montañas{
+    background-image: url(Imagenes/montañas.jpeg);
+        background-size: cover;
+        background-position: center;
+        animation-delay: -4s;
+}
+#montañas:hover{
+    box-shadow: 0px 0px 10px rgb(124, 69, 24);
+}
+.tarjeta h3{
+    color: white;
+    font-size: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 70px;
+    background-color: black;
+}
+#playa{
+    background-image: url(Imagenes/playa.jpeg);
+        background-size: cover;
+        background-position: center;
+        animation-delay: -5s;
+}
+#playa:hover{
+    box-shadow: 0px 0px 10px rgb(124, 238, 124);
+}
+.tarjeta h3{
+    color: white;
+    font-size: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 70px;
+    background-color: black;
+}
+#selva{
+    background-image: url(Imagenes/selva.jpeg);
+        background-size: cover;
+        background-position: center;
+        animation-delay: -6s;
+}
+#selva:hover{
+    box-shadow: 0px 0px 10px rgb(124, 238, 124);
+}
+.tarjeta h3{
+    color: white;
+    font-size: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 70px;
+    background-color: rgb(119, 121, 221);
+}
